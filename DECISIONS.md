@@ -11,6 +11,19 @@ Longer decisions get their own file in `docs/decisions/`.
 
 ---
 
+## 2026-12-29 — ClimaLab es de 2NMAS1, S.A.
+
+**Contexto.** El pie, los informes exportados y el README atribuían la marca a Prozess Group S.A.,
+que es una empresa independiente de 2n+1.
+
+**Decisión.** El titular de ClimaLab es 2NMAS1, S.A. (2n+1). Confirmado por Ulises en conversación
+con Claude Code el 2026-12-29.
+
+**Consecuencias.** Los informes ya exportados y `docs/ClimaLab_v4_Benchmarking_Competitivo.docx.md`
+conservan el texto con el que se emitieron.
+
+---
+
 ## 2026-10-30 — Adopt the harness
 
 **Context.** Agent sessions were starting from zero: rediscovering how to build, what was

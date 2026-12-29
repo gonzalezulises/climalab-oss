@@ -321,4 +321,4 @@ Cualquier cambio que las viole requiere actualización de esta sección primero.
 
 ## Licencia
 
-Propietario — Rizo.ma / Prozess Group S.A.
+Propietario — 2NMAS1, S.A. (2n+1)

@@ -1,6 +1,6 @@
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@/components/ui/tooltip";
 
-const COPYRIGHT = "© 2026 Rizo.ma — ClimaLab es marca propiedad de Prozess Group S.A.";
+const COPYRIGHT = "© 2026 2n+1 — ClimaLab es marca propiedad de 2NMAS1, S.A.";
 
 const DISCLAIMER =
   "Los resultados e insights generados por ClimaLab, incluyendo análisis estadísticos e interpretaciones de IA, son de carácter informativo y no constituyen asesoría profesional, legal ni psicológica. Las decisiones organizacionales deben complementarse con juicio profesional calificado.";
