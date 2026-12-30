@@ -124,8 +124,8 @@ export async function fetchImageBuffer(url: string): Promise<Buffer | null> {
 
 export function makeFooterText(showPoweredBy: boolean, organizationName: string) {
   return showPoweredBy
-    ? "Generado por ClimaLab · © 2026 Rizo.ma — Marca propiedad de Prozess Group S.A."
-    : `Generado para ${organizationName} · © 2026 Rizo.ma — Marca propiedad de Prozess Group S.A.`;
+    ? "Generado por ClimaLab · © 2026 2n+1 — Marca propiedad de 2NMAS1, S.A."
+    : `Generado para ${organizationName} · © 2026 2n+1 — Marca propiedad de 2NMAS1, S.A.`;
 }
 
 export function formatExportFilename(name: string, suffix: string) {
